@@ -6,6 +6,7 @@ Every clip has:
 - A `timestamp`: A `long` in UNIX time for the actual event the clip is based on
 - An `end_timestamp`: A `long` in UNIX time for the end of the clip
 - A `type`: An `Identifier` (in the form `namespace:type`) defining the type of clip
+- An `enabled` field: Technically an `integer`, it's really just a boolean.
 
 There are a few additional fields that some clips have:
 - `description`: A description of the event
