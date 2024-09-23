@@ -22,7 +22,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:break_block`
 - `description`: "Broke Dirt" (example)
-- `source`: "username" (name on scoreboard)
+- `source`: "username"
 - `object`: `minecraft:dirt` (example)
 - `source_x`/`source_y`/`source_z`: The user's location
 - `object_x`/`object_y`/`object_z`: The block's location
@@ -34,7 +34,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:attack_entity`
 - `description`: "Attacked Zombie" (example)
-- `source`: "username" (name on scoreboard)
+- `source`: "username"
 - `object`: `minecraft:zombie` (example)
 - `source_x`/`source_y`/`source_z`: The user's location
 - `object_x`/`object_y`/`object_z`: The entity's location
@@ -45,7 +45,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:use_item`
 - `description`: "Used My Favorite Snowball" (example)
-- `source`: "username" (name on scoreboard)
+- `source`: "username"
 - `object`: `minecraft:snowball` (example)
 - `source_x`/`source_y`/`source_z`: The user's location
 
@@ -55,7 +55,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:death`
 - `description`: "Player101 was killed by Player201 using [Diamond Sword]" (your death message)
-- `object`: `Player101` (name on scoreboard)
+- `object`: `Player101`
 - `object_x`/`object_y`/`object_z`: The users's location
 
 ### Placing a Block
@@ -64,7 +64,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:place_block`
 - `description`: "Placed Dirt" (example)
-- `source`: "username" (name on scoreboard)
+- `source`: "username"
 - `object`: `minecraft:dirt` (example)
 - `source_x`/`source_y`/`source_z`: The user's location
 - `object_x`/`object_y`/`object_z`: The blocks's location
@@ -75,7 +75,7 @@ There are a few additional fields that some clips have:
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:shoot_player`
 - `description`: "Shot a player with an arrow"
-- `source`: "username" (name on scoreboard)
+- `source`: "username"
 - `source_x`/`source_y`/`source_z`: The user's location
 Note that this one is spoofed by Hypixel when you join a game - you seem to always be at x=8.5, z=8.5, so you can filter it out.
 
@@ -85,5 +85,5 @@ Note that this one is spoofed by Hypixel when you join a game - you seem to alwa
 - `end_timestamp`: `timestamp + configurable`
 - `type`: `autocut:take_damage`
 - `description`: "Took 1.2 damage" (example, the precision is configurable)
-- `object`: `Player101` (name on scoreboard)
+- `object`: `Player101`
 - `object_x`/`object_y`/`object_z`: The user's location
